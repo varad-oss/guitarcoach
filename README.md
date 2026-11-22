@@ -141,6 +141,10 @@ npm run test:e2e    # 31 browser tests (run npm run build first)
 - Higher-quality slow-down for very slow speeds
 - On-device stem separation for your own recordings
 
+## License
+
+[MIT](LICENSE). The license covers this project's code only. Ultimate Guitar's content, YouTube videos and the GuitarSet dataset stay under their own terms.
+
 ## Acknowledgements
 
 - Accuracy evaluation uses **GuitarSet** (CC BY 4.0): Q. Xi, R. Bittner, J. Pauwels, X. Ye and J. P. Bello, "GuitarSet: A Dataset for Guitar Transcription", *ISMIR 2018*.
